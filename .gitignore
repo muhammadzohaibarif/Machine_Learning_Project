@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Conda and virtual environments
+.conda/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Dataset files
+*.csv
+
+# Temporary files
+*.log
+# Personal resume documents
+*.pdf
