@@ -1,0 +1,6 @@
+streamlit>=1.50
+pymupdf
+scikit-learn==1.9.1
+joblib
+numpy
+scipy
